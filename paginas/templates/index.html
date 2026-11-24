@@ -1,0 +1,171 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zynapex: tecnologia, estratégia e soluções digitais para transformar desafios em novas possibilidades.">
+    <title>{% block title %}Zynapex | Tecnologia com propósito{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% block header %}
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success site-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="#home" aria-label="Zynapex - início">
+                    <img class="site-logo" src="{% static 'img/logo da Zynapex.png' %}" alt="Zynapex">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarZynapex" aria-controls="navbarZynapex" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarZynapex">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                        <li class="nav-item ms-lg-3"><a class="nav-link nav-contact" href="#contatos">Vamos conversar</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    {% endblock %}
+
+    {% block content %}
+    <main>
+        <section class="hero-section" id="home">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-7">
+                        <span class="eyebrow"><span class="eyebrow-dot"></span> Tecnologia com propósito</span>
+                        <h1 class="hero-title">Ideias que conectam.<br><span>Tecnologia que transforma.</span></h1>
+                        <p class="hero-copy">Aproximamos estratégia e tecnologia para transformar desafios em novas possibilidades para o seu negócio.</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-success btn-lg" href="#servicos">Conheça nossas soluções <span aria-hidden="true">&rarr;</span></a>
+                            <a class="btn btn-outline-secondary btn-lg" href="#sobre">Descubra a Zynapex</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="hero-art bg-light d-flex flex-column align-items-center justify-content-center p-4" aria-label="Logo da Zynapex em destaque">
+                            <div class="hero-logo-wrap bg-dark">
+                                <img src="{% static 'img/logo da Zynapex.png' %}" alt="Logo da Zynapex">
+                            </div>
+                            <span class="hero-art-label mt-3">Inovação em movimento</span>
+                        </div>
+                    </div>
+                </div>
+                <a class="scroll-cue" href="#servicos">Conheça nosso trabalho <span aria-hidden="true">&darr;</span></a>
+            </div>
+        </section>
+
+        <section class="services-section section-space" id="servicos">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="eyebrow">O que fazemos</span>
+                    <h2>Soluções pensadas para <span>avançar</span></h2>
+                    <p>Unimos visão estratégica e tecnologia para ajudar sua empresa a seguir em frente.</p>
+                </div>
+                <div class="row g-4 mt-3">
+                    <div class="col-md-4">
+                        <article class="card service-card h-100 p-4 shadow-sm">
+                            <span class="service-number">01</span>
+                            <div class="service-icon bg-success text-white" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M7 15l4-4 3 2 5-6"></path><path d="M16 7h3v3"></path></svg>
+                            </div>
+                            <h3>Estratégia digital</h3>
+                            <p>Clareza para identificar oportunidades e planejar os próximos passos do seu negócio.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card service-card h-100 p-4 shadow-sm">
+                            <span class="service-number">02</span>
+                            <div class="service-icon bg-success text-white" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8m-4-4v4M8 9l-2 2 2 2m8-4 2 2-2 2m-3-5-2 6"></path></svg>
+                            </div>
+                            <h3>Soluções tecnológicas</h3>
+                            <p>Recursos digitais alinhados aos desafios reais e às necessidades de cada projeto.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card service-card h-100 p-4 shadow-sm">
+                            <span class="service-number">03</span>
+                            <div class="service-icon bg-success text-white" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3"></path><circle cx="12" cy="12" r="6"></circle><path d="m9.5 12 1.7 1.7 3.5-3.5"></path></svg>
+                            </div>
+                            <h3>Parceria contínua</h3>
+                            <p>Colaboração próxima para evoluir ideias e construir resultados sustentáveis.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section section-space bg-light" id="sobre">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-5">
+                        <span class="eyebrow">Sobre a Zynapex</span>
+                        <h2 class="about-title">O próximo passo começa com uma boa parceria.</h2>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1">
+                        <p class="about-copy">Acreditamos que a tecnologia gera mais valor quando parte de uma compreensão real das pessoas e dos desafios. Por isso, combinamos pensamento estratégico, colaboração e inovação para criar caminhos mais simples e eficientes.</p>
+                        <a class="text-link" href="#contatos">Vamos conversar <span aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contatos">
+            <div class="container">
+                <div class="contact-panel bg-success text-white">
+                    <div>
+                        <span class="eyebrow eyebrow-light">Vamos construir juntos?</span>
+                        <h2>Uma boa ideia merece sair do papel.</h2>
+                        <p>Encontre a Zynapex nas redes sociais e acompanhe as novidades.</p>
+                    </div>
+                    <a class="btn btn-light btn-lg" href="#redes-sociais">Conecte-se com a gente <span aria-hidden="true">&rarr;</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    {% endblock %}
+
+    {% block footer %}
+    <footer class="site-footer bg-success text-light" id="redes-sociais">
+        <div class="container py-5">
+            <div class="row align-items-center gy-4">
+                <div class="col-md-7">
+                    <a href="#home" aria-label="Zynapex - início">
+                        <img class="site-logo" src="{% static 'img/logo da Zynapex.png' %}" alt="Zynapex">
+                    </a>
+                    <p class="footer-tagline mt-2 mb-0">Tecnologia com propósito. Ideias para avançar.</p>
+                </div>
+                <div class="col-md-5 text-md-end">
+                    <h2 class="h6 text-uppercase mb-3">Acompanhe a Zynapex</h2>
+                    <div class="d-flex gap-3 justify-content-md-end">
+                        <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="icon-fill" cx="18" cy="6" r="1"></circle></svg>
+                        </a>
+                        <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-fill" d="M5.2 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM3.5 10h3.4v10H3.5zM9 10h3.3v1.4h.1a3.6 3.6 0 0 1 3.2-1.7c3.4 0 4 2.2 4 5V20h-3.4v-4.7c0-1.1 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5V20H9z"></path></svg>
+                        </a>
+                        <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-fill" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom py-3">
+            <div class="container text-center small">
+                &copy; {% now "Y" %} Zynapex. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+    {% endblock %}
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
