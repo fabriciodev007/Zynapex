@@ -5,16 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Zynapex: tecnologia, estratégia e soluções digitais para transformar desafios em novas possibilidades.">
-    <title>{% block title %}Zynapex | Tecnologia com propósito{% endblock %}</title>
+    <title>{% block title %}{% endblock %}</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
     {% block header %}
     <header class="site-header sticky-top">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-success site-navbar">
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
             <div class="container">
-                <a class="navbar-brand" href="#home" aria-label="Zynapex - início">
+                <a class="navbar-brand" href="{% url 'home' %}" aria-label="Zynapex - início">
                     <img class="site-logo" src="{% static 'img/logo da Zynapex.png' %}" alt="Zynapex">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarZynapex" aria-controls="navbarZynapex" aria-expanded="false" aria-label="Abrir menu">
@@ -22,9 +22,9 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarZynapex">
                     <ul class="navbar-nav ms-auto align-items-lg-center">
-                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'home' %}">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'sobre' %}">Sobre</a></li>
                         <li class="nav-item ms-lg-3"><a class="nav-link nav-contact" href="#contatos">Vamos conversar</a></li>
                     </ul>
                 </div>
@@ -37,7 +37,7 @@
     
 
     {% block footer %}
-    <footer class="site-footer bg-success text-light" id="redes-sociais">
+    <footer class="site-footer text-light" id="redes-sociais">
         <div class="container py-5">
             <div class="row align-items-center gy-4">
                 <div class="col-md-7">
